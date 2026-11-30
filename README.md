@@ -1,1 +1,1 @@
-# jailbreaks-AI
+# dont forget about mercy!
